@@ -144,7 +144,7 @@ We’ve delivered 1500+ projects across the globe, offering reliable solutions f
                                             <Link to="/educational-institution" >Educational Institutions</Link>
                                         </li>
                                         <li>
-                                            <Link to="hospitality-convention" >Hospitality & Convention Halls</Link>
+                                            <Link to="/hospitality-convention" >Hospitality & Convention Halls</Link>
                                         </li>
                                         <li>
                                             <Link to="/defense-government" >Defense & Government Venues</Link>
