@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import axios from "axios";
+import { trackEvent } from "@/utils/analytics";
 import { toast } from "react-toastify";
 import "react-international-phone/style.css";
 
@@ -139,6 +140,7 @@ const Popup = ({ showPopup, setShowPopup, pdfUrl, title }) => {
 
       if (res.data.success) {
         toast.success("OTP Verified ✅");
+        trackEvent("generate_lead", { form_name: "tds_download", item_name: title });
         setTimeout(() => {
           window.open(pdfUrl, "_blank");
           closePopup();

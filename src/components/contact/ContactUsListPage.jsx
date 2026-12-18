@@ -1,5 +1,6 @@
     import { useState } from 'react';
     import { toast } from 'react-toastify';
+import { trackEvent } from '@/utils/analytics';
     import PhoneInput from 'react-phone-input-2'
     import 'react-phone-input-2/lib/style.css'
     const ContactUsListPage = () => {
@@ -43,6 +44,7 @@
     setMessage('');
     setChooseSolution('');
     e.target.reset();
+    trackEvent("generate_lead", { form_name: "contact_form", solution: choosesolution });
     toast.success("Thanks You, We’ve received your message and will respond shortly.");
 } else {
     const errorData = await res.json();  // Capture the error details

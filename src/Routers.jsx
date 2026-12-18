@@ -57,14 +57,14 @@ import PrivacyPolicyPage from './pages/PrivacyPolicy/PrivacyPolicyPage';
 import TermsConditionPage from './pages/TermsCondition/TermsConditionPage';
 import VideoTest from './components/Product/VideoTest';
 import HomeHeaderAnimation from './components/animation/HomeHeaderAnimation';
+import SeoManager from './components/seo/SeoManager';
 const Routers = () => {
     const isAuthenticated = localStorage.getItem('isAuthenticated') === 'true';
 
 
     return (
         <>
-       
-        
+            <SeoManager />
             <Routes>
 
                 <Route path="/animation" element={<HomeHeaderAnimation/>}/>

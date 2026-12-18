@@ -39,7 +39,7 @@ const ProductPage = () => {
     <>
     
     <Helmet>
-  <title>Seating Products</title>
+  <title>{`${product.hero?.tag || "Seating"} ${product.overview?.types ? ""+String(product.overview.types).trim()+" " : ""}| SR Seating`}</title>
 
   <meta
     name="description"
@@ -60,7 +60,7 @@ const ProductPage = () => {
     content="Discover a curated lineup of premium seating designed with precision engineering, quality materials, and over 3 lakh+ installations nationwide."
   />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://srseating.com/products" />
+  <meta property="og:url" content={`https://srseating.com/product-details/${numId}`} />
   <meta property="og:image" content="https://srseating.blr1.cdn.digitaloceanspaces.com/image/favicon.svg" />
 
   <meta name="twitter:card" content="summary_large_image" />

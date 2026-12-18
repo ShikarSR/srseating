@@ -1,6 +1,7 @@
 // src/pages/BlogSingleWithSidebarPage.jsx
 import { useEffect, useMemo } from 'react';
 import { useParams } from 'react-router-dom';
+import { Helmet } from 'react-helmet';
 import BlogData from '@/assets/jsonData/blog/BlogData.json';
 import BlogSingleWithSidebarContent from '@/components/home/BlogSingleWithSidebarContent';
 import BodyClassV2 from '@/components/classes/BodyClassV2';
